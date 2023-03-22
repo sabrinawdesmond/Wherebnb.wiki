@@ -1,1 +1,1 @@
-Welcome to the WnereBnB wiki!
+Welcome to the WhereBnB wiki!
