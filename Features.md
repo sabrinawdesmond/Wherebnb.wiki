@@ -1,4 +1,4 @@
-# Welcome to the WnereBnB wiki!
+# Welcome to the WhereBnB wiki!
 
 WhereBnB is a clone of AirBnB, a website where you can rent places to stay.
 
