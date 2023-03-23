@@ -37,12 +37,14 @@
 | **column name** | **data type** | **details** |
 |-------------|------------|---------|
 | `id` | bigInt | not null, primary key|
+| `reserver_id` | bigInt | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 | `check_in` | datetime | not null |
 | `check_out` | datetime | not null|
 | `num_guests` | integer | not null |
 * `belongs_to reserver`
+* `reserver_id` references `users`
 
 ## `reviews` 
 | **column name** | **data type** | **details** |
