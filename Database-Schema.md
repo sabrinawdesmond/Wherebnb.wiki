@@ -22,7 +22,7 @@
 | `id`| bigInt | not null, primary key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-| `host_id | bigInt | not null, unique|
+| `host_id` | bigInt | not null, unique|
 | `title` | string | not null |
 | `description` | text | not null |
 | `city` | string | not null |
