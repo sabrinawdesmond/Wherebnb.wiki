@@ -25,6 +25,7 @@
 | `host_id` | bigInt | not null, unique|
 | `title` | string | not null |
 | `description` | text | not null |
+| `address` | string | not null |
 | `city` | string | not null |
 | `country` | string | not null |
 | `num_beds` | integer | not null |
