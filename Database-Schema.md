@@ -39,6 +39,7 @@
 |-------------|------------|---------|
 | `id` | bigInt | not null, primary key|
 | `reserver_id` | bigInt | not null |
+| `listing_id` | bigInt | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 | `check_in` | datetime | not null |
@@ -46,6 +47,7 @@
 | `num_guests` | integer | not null |
 * `belongs_to reserver`
 * `reserver_id` references `users`
+* `listing_id` references `listings`
 
 ## `reviews` 
 | **column name** | **data type** | **details** |
