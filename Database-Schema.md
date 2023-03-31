@@ -3,7 +3,7 @@
 ## `users`
 | **column name** | **data type** | **details** |
 |-------------|------------|---------|
-| `user_id` | bigInt | not null, primary key |
+| `user_id` | integer | not null, primary key |
 | `email` | string | not null, unique |
 | `first_name` | string | not null |
 | `last_name` | string | not null |
@@ -19,10 +19,10 @@
 ## `listings`
 | **column name** | **data type** | **details** |
 |-------------|------------|---------|
-| `id`| bigInt | not null, primary key |
+| `id`| integer | not null, primary key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-| `host_id` | bigInt | not null, unique|
+| `host_id` | integer | not null, unique|
 | `title` | string | not null |
 | `description` | text | not null |
 | `address` | string | not null |
@@ -38,9 +38,9 @@
 ## `reservations`
 | **column name** | **data type** | **details** |
 |-------------|------------|---------|
-| `id` | bigInt | not null, primary key|
-| `reserver_id` | bigInt | not null |
-| `listing_id` | bigInt | not null |
+| `id` | integer | not null, primary key|
+| `reserver_id` | integer | not null |
+| `listing_id` | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 | `check_in` | datetime | not null |
@@ -53,11 +53,11 @@
 ## `reviews` 
 | **column name** | **data type** | **details** |
 |-------------|------------|---------|
-| `review_id` | bigInt | not null, primary key |
+| `review_id` | integer | not null, primary key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-| `reviewer_id` | bigInt | not null, unique |
-| `listing_id` | bigInt | not null |
+| `reviewer_id` | integer | not null, unique |
+| `listing_id` | integer | not null |
 | `content` | text | not null |
 * `belongs_to reviewer`
 * `reviewer_id` references `users`
