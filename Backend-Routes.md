@@ -1,5 +1,5 @@
 ## `users`
-* `GET /api/users/:id` sends user to their user information page
+* `GET /api/users/:id` sends information regarding a specific user
 * `POST /api/users` new user signup
 * `PUT /api/users/:id` edit user information
 * `DELETE /api/users/:id` delete user account 
@@ -17,8 +17,8 @@
 
 ## `reservations`
 * `GET /api/reservations` returns all upcoming user reservations
-* `GET /api/listing_id/reservations` returns all upcoming reservations for a specific listing
-* `POST /api/listing_id/reservations` create new reservation
+* `GET /api/:listingId/reservations` returns all upcoming reservations for a specific listing
+* `POST /api/:listingId/reservations` create new reservation
 * `PUT /api/reservations/:id` edit a current reservation
 * `DELETE /api/reservations/:id` delete reservation
 
