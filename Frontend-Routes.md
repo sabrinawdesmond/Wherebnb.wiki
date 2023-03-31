@@ -15,3 +15,7 @@
 > * User review show page
 * `/reviews/new`
 > * New review form
+* `/listings`
+> * view index of listings
+* `/listings/:listingId 
+> * view specific listings
