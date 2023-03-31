@@ -1,5 +1,7 @@
 # Welcome to the WhereBnB wiki!
 
+[Live Page]()
+
 * [Features](https://github.com/sabrinawdesmond/WhereBnB/wiki/Features)
 * [Database Schema](https://github.com/sabrinawdesmond/WhereBnB/wiki/Database-Schema)
 * [Sample State](https://github.com/sabrinawdesmond/WhereBnB/wiki/Sample-State)
