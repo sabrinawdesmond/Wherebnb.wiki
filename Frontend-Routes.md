@@ -17,5 +17,5 @@
 > * New review form
 * `/listings`
 > * view index of listings
-* `/listings/:listingId 
+* `/listings/:listingId`
 > * view specific listings
