@@ -28,7 +28,7 @@
 | `address` | string | not null |
 | `city` | string | not null |
 | `country` | string | not null |
-| `price` | integer | not null |
+| `price` | float | not null |
 | `num_beds` | integer | not null |
 | `num_rooms` | integer | not null |
 | `num_bathrooms` | integer | not null |
