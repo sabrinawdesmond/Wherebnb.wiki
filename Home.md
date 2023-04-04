@@ -1,6 +1,6 @@
 # Welcome to the WhereBnB wiki!
 
-[Live Page]()
+[Live Page](https://wherebnb-nh9o.onrender.com/)
 
 * [Features](https://github.com/sabrinawdesmond/WhereBnB/wiki/Features)
 * [Database Schema](https://github.com/sabrinawdesmond/WhereBnB/wiki/Database-Schema)
