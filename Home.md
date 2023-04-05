@@ -1,4 +1,4 @@
-# Welcome to the WhereBnB wiki!
+# Welcome to the Wherebnb wiki!
 
 [Live Page](https://wherebnb-nh9o.onrender.com/)
 
