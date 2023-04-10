@@ -16,14 +16,11 @@ WhereBnB is a clone of AirBnB, a website where you can rent places to stay.
 ### 4. Reservations (2 days)
 > * Ability to create, update/change, cancel reservations with CRUD
 > * Hosts can manage their reservations for their listings and users can manage their own reservations
-### 5. Search (2 days)
-> * Able to use the search bar to define travel dates, destinations and other applicable information
-> * can search via destination, number of people, and dates
-### 6. Reviews (2 days)
+### 5. Reviews (2 days)
 > * Users can create, update/change, delete reviews of their past stays, CRUD
 > * when logged in, users can manage their reviews
-### 7. Google Maps API (2 days)
+### 6. Google Maps API (2 days)
 > * Integrate Google Maps into App
 > * Enable search via Google Maps
-### 8. Production ReadMe (0.5 day)
+### 7. Production ReadMe (0.5 day)
 
